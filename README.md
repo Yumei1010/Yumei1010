@@ -45,14 +45,14 @@
 
 | Language | Bytes |
 | --- | --- |
-| C# | 992.9 KB |
 | JavaScript | 790.9 KB |
+| C# | 646.3 KB |
 | TypeScript | 406.8 KB |
 | Astro | 284.5 KB |
 | Svelte | 106.3 KB |
 | CSS | 83.8 KB |
 | Stylus | 23.5 KB |
-| GDShader | 10.2 KB |
+| PowerShell | 9.7 KB |
 <!--END_LANGS-->
 
 ### ⏱️ WakaTime
