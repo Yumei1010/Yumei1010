@@ -46,8 +46,8 @@
 | Language | Bytes |
 | --- | --- |
 | C# | 859.4 KB |
-| JavaScript | 790.9 KB |
-| TypeScript | 406.8 KB |
+| JavaScript | 791.3 KB |
+| TypeScript | 405.0 KB |
 | Astro | 284.5 KB |
 | Java | 108.8 KB |
 | Svelte | 106.3 KB |
