@@ -52,7 +52,7 @@
 | Java | 108.8 KB |
 | Svelte | 106.3 KB |
 | CSS | 83.8 KB |
-| PowerShell | 63.8 KB |
+| GDScript | 73.9 KB |
 <!--END_LANGS-->
 
 ### ⏱️ WakaTime
